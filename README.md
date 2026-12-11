@@ -1,36 +1,43 @@
 # FoodDesk — Restaurant Management System
 
-FoodDesk is a modern restaurant operations web application built for Nigerian hospitality workflows (demonstrated with **Buka & Ember Kitchen**, Victoria Island, Lagos). It unifies front-of-house service, kitchen ticket dispatching, floor-plan seating, menu engineering, stock tracking, and revenue reporting in a single responsive workspace.
+**Live Demo:** https://fooddeskbt.netlify.app
 
-## Features
+FoodDesk is a restaurant operations management application designed to help restaurants coordinate orders, manage tables, organise menus and monitor daily business activities.
 
-- **Service Dashboard**: Live today's sales (`₦`), total & pending/completed orders, average order value, table occupancy breakdown, hourly sales trend chart, and popular dishes.
-- **Orders & POS**: Create, edit, and delete orders across Dine-in, Takeaway, and Delivery; adjust quantities, apply percentage or fixed Naira discounts, add kitchen notes, and calculate VAT & service charges automatically.
-- **Kitchen Display System (KDS)**: High-contrast 3-column kitchen pass board (*New Orders*, *Preparing*, *Ready for Pickup*) with live ticking elapsed timers, dish-by-dish plating check-off, kitchen instructions callouts, and one-tap status progression.
-- **Table Floor Plan**: Architectural zone layout (*Main Dining Hall*, *Terrace Lounge*, *Private Courtyard*) with table shapes, seating capacities, live status changes (*Available*, *Occupied*, *Reserved*, *Cleaning*), and direct order assignment.
-- **Menu & Categories**: 28 seeded Nigerian dishes across 6 categories (*Starters*, *Main Dishes*, *Rice Dishes*, *Grills*, *Drinks*, *Desserts*) with food photography, Naira pricing, availability toggles, and full add/edit/delete support.
-- **Reservations, Guests & Staff**: Table booking management with one-click guest seating, guest profiles with live spending & order history, and staff roster with role/station assignments and duty status toggles.
-- **Inventory & Reports**: Par-level stock alerts, quick restock/consume adjustments, period-based revenue & category analytics, staff activity, and CSV report export.
-- **Settings**: Editable restaurant profile, opening hours, VAT/service charge rates, Naira (`₦`) currency formatting, and a live thermal receipt preview.
+### Key Features
+- Restaurant operations dashboard.
+- Order management.
+- Kitchen display system.
+- Visual table management.
+- Menu and category management.
+- Reservation management.
+- Customer and staff management.
+- Ingredient inventory tracking.
+- Sales reports and analytics.
 
-## Tech Stack
+### Technology
+React · Vite · JavaScript · Tailwind CSS · Lucide React
 
-- **React 19** + **Vite**
-- **Tailwind CSS v4**
-- **Lucide React** icons
-- **TypeScript**
+### AI-Assisted Development
 
-## Setup & Development
+I used AI-assisted development to speed up the implementation of FoodDesk, providing detailed prompts that defined the restaurant workflows, visual direction, kitchen display and table management experience.
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Start the development server:
-   ```bash
-   npm run dev
-   ```
-3. Build for production:
-   ```bash
-   npm run build
-   ```
+I actively directed the development, reviewed generated components, assessed the user experience and refined the application to ensure its different operational areas worked together.
+
+The project reflects my interest in applying AI to practical business software development, with clear requirements, human oversight and attention to the finished user experience.
+
+### Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+To create a production build:
+
+```bash
+npm run build
+```
+:::
