@@ -1,0 +1,6 @@
+{
+  "name": "FoodDesk",
+  "description": "FoodDesk — Complete restaurant operations, kitchen display, table floor plan, menu, inventory, and analytics system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
